@@ -1,0 +1,22 @@
+.row{
+    
+    margin-right: 20px;
+    margin-left: 20px;
+}
+.card{
+    margin-top: 50px;
+    background: linear-gradient(135deg, #ac2304, rgba(92, 4, 4, 0.2));
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+p{
+    color:white;
+}
+
